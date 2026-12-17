@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { ArrowLeft, ArrowRight } from "lucide-react"
+import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Footer } from "@/components/footer"
 import { Header } from "@/components/header"
@@ -122,6 +122,17 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
               </div>
               <div className="md:col-span-4 md:pt-12">
                 <p className="text-lg text-muted-foreground leading-relaxed">{study.description}</p>
+                {study.url ? (
+                  <a
+                    href={study.url}
+                    target="_blank"
+                    rel="noopener"
+                    className="mt-6 inline-flex items-center text-sm font-medium text-primary hover:underline"
+                  >
+                    Visit {new URL(study.url).hostname}
+                    <ArrowUpRight className="ml-1 h-4 w-4" />
+                  </a>
+                ) : null}
               </div>
             </div>
           </div>

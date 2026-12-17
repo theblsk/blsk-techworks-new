@@ -81,7 +81,7 @@ export const services = [
       "Businesses adding a mobile layer to an existing platform",
       "Teams that need one codebase across iOS and Android",
     ],
-    proof: "Previous mobile work includes authenticated apps with realtime notifications, backend APIs, and production deployment pipelines.",
+    proof: "Driver's Den is a live car maintenance app for iPhone and iPad, with guest-to-account data migration, service reminders, in-app subscriptions, and English and Arabic layouts.",
   },
   {
     slug: "saas-development",
@@ -175,6 +175,25 @@ export const caseStudies = [
       "Pulse is launched and profitable. It holds more than 324,000 reservation records across 32 hotel properties and runs an average of three automations per property for each reservation-state transition.",
     services: ["Technology Leadership", "SaaS Development", "Backend and API Development", "AI-Assisted Workflows"],
     stack: ["Next.js", "TypeScript", "PostgreSQL", "Cloud Run", "Oracle Hospitality APIs", "Alliance APIs"],
+  },
+  {
+    slug: "drivers-den-car-maintenance-app",
+    title: "Driver's Den car maintenance app",
+    client: "Driver's Den",
+    label: "Consumer Mobile App",
+    url: "https://getdriversden.com",
+    description:
+      "A car maintenance app for iPhone and iPad that keeps each car's service history, costs, reminders, and modifications in one place.",
+    metaDescription:
+      "Case study: BLSK Labs built Driver's Den, a car maintenance app for iPhone and iPad with service history, reminders, cost tracking, subscriptions, and English and Arabic support.",
+    challenge:
+      "Car owners keep service history across notes apps, spreadsheets, and paper receipts. Driver's Den needed to replace that with a record people can start without an account, keep using when the connection drops, and move into an account later without losing data.",
+    solution:
+      "BLSK Labs designs and builds Driver's Den end to end: a React Native app on Expo, a Convex backend, Clerk authentication, RevenueCat subscriptions, and a Next.js marketing site. Guests keep their garage on the device and carry it into an account when they sign up. The app schedules service reminders, exports a car's history for a buyer or mechanic, suggests brands and models from a bundled vehicle catalog, and lays out for both iPhone and iPad in English and Arabic.",
+    outcome:
+      "Driver's Den is live on the App Store for iPhone and iPad and free to download. It ships regular releases, with an optional Supporter Pack alongside its subscriptions and an Android port in development.",
+    services: ["Product Development", "Mobile App Development", "Backend Development", "In-App Subscriptions"],
+    stack: ["React Native", "Expo", "TypeScript", "Convex", "Clerk", "RevenueCat", "Next.js"],
   },
   {
     slug: "payfac-reconciliation-systems",
